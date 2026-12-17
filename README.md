@@ -1,4 +1,4 @@
-# Hesiva
+# Hesiva (ASKIYA ALINDI)
 
 Hesiva, büyükbaş veteriner hekimliği iş akışında kullanılan müşteri hesap, borç ve ödeme takibini modernleştirmek amacıyla geliştirilen offline-first masaüstü uygulamasıdır.
 
